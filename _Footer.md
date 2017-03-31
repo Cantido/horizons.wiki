@@ -1,0 +1,1 @@
+This wiki should be used for information only relevant to developers of the project. Documentation for the application itself should be written in the `docs/` directory in the repo.
